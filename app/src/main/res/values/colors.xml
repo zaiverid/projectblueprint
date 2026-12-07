@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Windows 98 Retro-Modern Palette -->
+    <color name="win98_teal">#008080</color>
+    <color name="win98_dark_bg">#1E1E1E</color>
+    <color name="win98_dark_grid">#2E2E2E</color>
+    <color name="win98_gray">#C0C0C0</color>
+    <color name="win98_gray_light">#DFDFDF</color>
+    <color name="win98_gray_dark">#808080</color>
+    <color name="win98_navy">#000080</color>
+    <color name="win98_navy_accent">#1084D0</color>
+    <color name="win98_white">#FFFFFF</color>
+    <color name="win98_black">#000000</color>
+    <color name="win98_field_bg">#FFFFFF</color>
+    <color name="win98_node_blue">#D7E8FF</color>
+    <color name="win98_node_gray">#E4E4E4</color>
+    <color name="win98_node_yellow">#FFF6C9</color>
+    <color name="win98_danger">#B00020</color>
+    <color name="win98_teal_grid">#1A9494</color>
+</resources>

@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Identitas Aplikasi -->
+    <string name="app_name">Project Blueprint</string>
+    <string name="app_version">v1.0 Beta</string>
+    <string name="app_tagline">Rancang arsitektur proyekmu secara visual.</string>
+    <string name="splash_loading">Memuat Ruang Kerja Blueprint...</string>
+    <string name="splash_ready">Ruang Kerja Siap</string>
+
+    <!-- Jendela Utama & Taskbar -->
+    <string name="window_title_main">Project Blueprint - [%1$s]</string>
+    <string name="untitled_project">Blueprint Tanpa Judul</string>
+    <string name="btn_start">Mulai</string>
+    <string name="btn_collapse_toolbar">Tutup</string>
+    <string name="btn_expand_toolbar">Alat</string>
+    <string name="btn_minimize">_</string>
+    <string name="btn_close">X</string>
+
+    <!-- Aksi Toolbar -->
+    <string name="tool_add_node">+ Node</string>
+    <string name="tool_add_text">T Teks</string>
+    <string name="tool_connect">Hubung</string>
+    <string name="tool_select">Pilih</string>
+    <string name="tool_delete">Hapus</string>
+    <string name="tool_save">Simpan</string>
+    <string name="tool_export">Ekspor</string>
+    <string name="tool_undo">Undo</string>
+    <string name="tool_redo">Redo</string>
+    <string name="tool_projects">Berkas</string>
+    <string name="tool_settings">Atur</string>
+    <string name="tool_zoom_in">+</string>
+    <string name="tool_zoom_out">-</string>
+    <string name="tool_fit_reset">100%</string>
+
+    <!-- Deskripsi Aksesibilitas -->
+    <string name="cd_app_icon">Ikon Project Blueprint</string>
+    <string name="cd_tool_add_node">Tambah node arsitektur</string>
+    <string name="cd_tool_add_text">Tambah catatan teks</string>
+    <string name="cd_tool_connect">Aktifkan mode hubungkan node</string>
+    <string name="cd_tool_select">Aktifkan mode pilih dan geser</string>
+    <string name="cd_tool_delete">Hapus item terpilih</string>
+    <string name="cd_tool_save">Simpan proyek blueprint</string>
+    <string name="cd_tool_export">Ekspor atau cetak blueprint</string>
+    <string name="cd_tool_undo">Batalkan aksi terakhir</string>
+    <string name="cd_tool_redo">Ulangi aksi terakhir</string>
+    <string name="cd_tool_projects">Buka daftar proyek tersimpan</string>
+    <string name="cd_tool_settings">Buka pengaturan</string>
+    <string name="cd_toggle_toolbar">Lipat atau buka toolbar</string>
+    <string name="cd_canvas">Kanvas arsitektur blueprint interaktif</string>
+
+    <!-- Mode Kanvas & Status Bar -->
+    <string name="mode_select">MODE: PILIH / GESER</string>
+    <string name="mode_connect">MODE: HUBUNGKAN (KETUK ASAL -> TUJUAN)</string>
+    <string name="mode_connect_pending">MENGHUBUNGKAN DARI: %1$s (KETUK TUJUAN)</string>
+    <string name="status_nodes_connectors">Node: %1$d | Garis: %2$d | Zoom: %3$d%%</string>
+    <string name="status_hint_double_tap">Ketuk 2x node atau garis untuk edit</string>
+
+    <!-- Konten Node Default / Contoh -->
+    <string name="default_node_title">Layanan Baru</string>
+    <string name="default_node_desc">Jelaskan peran komponen</string>
+    <string name="default_text_title">Catatan</string>
+    <string name="default_text_desc">Anotasi arsitektur</string>
+    <string name="default_connector_label">HTTPS</string>
+
+    <!-- Node Template Awal -->
+    <string name="starter_client_title">Aplikasi Android</string>
+    <string name="starter_client_desc">UI Klien Mobile</string>
+    <string name="starter_api_title">API Gateway</string>
+    <string name="starter_api_desc">Router REST / Auth</string>
+    <string name="starter_db_title">Database Inti</string>
+    <string name="starter_db_desc">Penyimpanan Data Utama</string>
+    <string name="starter_link_1">HTTPS / JSON</string>
+    <string name="starter_link_2">Kueri SQL</string>
+
+    <!-- Preset Ikon Node -->
+    <string name="icon_android">Android</string>
+    <string name="icon_server">Server</string>
+    <string name="icon_database">Database</string>
+    <string name="icon_payment">Pembayaran</string>
+    <string name="icon_api">API</string>
+    <string name="icon_provider">Provider</string>
+    <string name="icon_user">Pengguna</string>
+    <string name="icon_cloud">Cloud</string>
+    <string name="icon_text">Catatan</string>
+
+    <!-- Warna Node -->
+    <string name="color_white">Putih</string>
+    <string name="color_blue">Biru Muda</string>
+    <string name="color_gray">Abu-abu Win98</string>
+    <string name="color_yellow">Kuning Catatan</string>
+
+    <!-- Dialog Edit Node -->
+    <string name="dialog_node_edit_title">Edit Properti Node</string>
+    <string name="dialog_node_title_label">Judul Node</string>
+    <string name="dialog_node_title_hint">mis. Server Auth</string>
+    <string name="dialog_node_desc_label">Deskripsi / Sub-judul</string>
+    <string name="dialog_node_desc_hint">mis. Mengelola JWT &amp; OAuth2</string>
+    <string name="dialog_node_icon_label">Ikon Komponen</string>
+    <string name="dialog_node_color_label">Warna Latar Kartu</string>
+    <string name="dialog_btn_apply">OK</string>
+    <string name="dialog_btn_cancel">Batal</string>
+    <string name="dialog_btn_delete">Hapus</string>
+
+    <!-- Dialog Edit Konektor -->
+    <string name="dialog_connector_edit_title">Edit Properti Konektor</string>
+    <string name="dialog_connector_label">Label Garis</string>
+    <string name="dialog_connector_hint">mis. HTTPS, JSON, gRPC, API</string>
+    <string name="dialog_connector_style">Gaya Garis</string>
+    <string name="connector_style_orthogonal">Ortogonal (Siku 90)</string>
+    <string name="connector_style_bezier">Lengkung (Bezier)</string>
+    <string name="dialog_connector_color">Warna Garis</string>
+    <string name="connector_color_black">Hitam Klasik</string>
+    <string name="connector_color_navy">Biru Blueprint</string>
+
+    <!-- Dialog Simpan / Ekspor / Proyek -->
+    <string name="dialog_save_title">Simpan Proyek Blueprint</string>
+    <string name="dialog_save_name_label">Nama Proyek</string>
+    <string name="dialog_save_name_hint">Masukkan judul proyek</string>
+    <string name="dialog_export_title">Ekspor &amp; Cetak Blueprint</string>
+    <string name="export_png_gallery">Ekspor PNG ke Galeri</string>
+    <string name="export_json_file">Ekspor File JSON</string>
+    <string name="import_json_file">Impor File JSON</string>
+    <string name="export_print">Cetak Blueprint</string>
+    <string name="dialog_projects_title">Blueprint Tersimpan</string>
+    <string name="btn_new_project">Baru Kosong</string>
+    <string name="btn_load_project">Buka</string>
+    <string name="projects_empty">Belum ada blueprint tersimpan. Ketuk Simpan untuk menyimpan desain saat ini.</string>
+    <string name="project_meta_format">%1$d node • %2$d garis</string>
+
+    <!-- Aktivitas Pengaturan -->
+    <string name="settings_title">Pengaturan Sistem - Project Blueprint</string>
+    <string name="settings_section_general">Ruang Kerja &amp; Tampilan</string>
+    <string name="settings_language_label">Bahasa Aplikasi</string>
+    <string name="settings_language_desc">Pilih antara Bahasa Inggris dan Indonesia</string>
+    <string name="settings_btn_change_lang">Bahasa...</string>
+    <string name="settings_theme_label">Tema Latar Desktop</string>
+    <string name="settings_theme_light">Teal Terang (#008080)</string>
+    <string name="settings_theme_dark">Retro Gelap (#1E1E1E)</string>
+    <string name="settings_snap_label">Auto-Snap Node ke Grid</string>
+    <string name="settings_snap_desc">Ratakan posisi node ke grid 24dp otomatis</string>
+    <string name="settings_scroll_mode_label">Gestur Kanvas Satu Jari</string>
+    <string name="settings_scroll_pan">Geser Kanvas (Cubit untuk Zoom)</string>
+    <string name="settings_scroll_zoom">Seret Vertikal Zoom (Geser Dua Jari)</string>
+    <string name="settings_btn_back">Kembali ke Kanvas</string>
+
+    <!-- Aktivitas Bahasa -->
+    <string name="language_title">Pengaturan Bahasa &amp; Wilayah</string>
+    <string name="language_prompt">Pilih bahasa tampilan yang diinginkan:</string>
+    <string name="language_english">English (United States)</string>
+    <string name="language_indonesian">Bahasa Indonesia (ID)</string>
+    <string name="language_applied">Bahasa diperbarui</string>
+
+    <!-- Pesan Umpan Balik & Error -->
+    <string name="msg_saved_ok">Blueprint "%1$s" disimpan secara lokal.</string>
+    <string name="msg_loaded_ok">Memuat "%1$s".</string>
+    <string name="msg_save_error">Gagal menyimpan blueprint: %1$s</string>
+    <string name="msg_load_error">Gagal membaca JSON blueprint: %1$s</string>
+    <string name="msg_export_png_ok">PNG diekspor ke Pictures/ProjectBlueprint.</string>
+    <string name="msg_export_png_err">Gagal mengekspor PNG: %1$s</string>
+    <string name="msg_export_json_ok">JSON berhasil diekspor.</string>
+    <string name="msg_import_json_ok">Blueprint "%1$s" berhasil diimpor.</string>
+    <string name="msg_max_nodes_reached">Batas maksimal 100 node per kanvas tercapai.</string>
+    <string name="msg_select_item_first">Ketuk node atau konektor terlebih dahulu untuk menghapus.</string>
+    <string name="msg_cannot_connect_self">Tidak dapat menghubungkan node ke dirinya sendiri.</string>
+    <string name="msg_connector_created">Terhubung %1$s -> %2$s</string>
+    <string name="msg_nothing_to_undo">Tidak ada yang bisa di-undo.</string>
+    <string name="msg_nothing_to_redo">Tidak ada yang bisa di-redo.</string>
+    <string name="msg_permission_denied_export">Izin penyimpanan diperlukan untuk menyimpan PNG di Android 9 ke bawah.</string>
+    <string name="msg_print_job_name">Diagram Project Blueprint</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "Project Blueprint",
+  "description": "Design your project architecture visually. Visual IDE for project architecture in a crisp retro-modern Windows 98 style.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

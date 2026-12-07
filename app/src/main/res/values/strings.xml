@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Identity -->
+    <string name="app_name">Project Blueprint</string>
+    <string name="app_version">v1.0 Beta</string>
+    <string name="app_tagline">Design your project architecture visually.</string>
+    <string name="splash_loading">Initializing Blueprint Workspace...</string>
+    <string name="splash_ready">Workspace Ready</string>
+
+    <!-- Main Window & Taskbar -->
+    <string name="window_title_main">Project Blueprint - [%1$s]</string>
+    <string name="untitled_project">Untitled Blueprint</string>
+    <string name="btn_start">Start</string>
+    <string name="btn_collapse_toolbar">Hide</string>
+    <string name="btn_expand_toolbar">Tools</string>
+    <string name="btn_minimize">_</string>
+    <string name="btn_close">X</string>
+
+    <!-- Toolbar Actions -->
+    <string name="tool_add_node">+ Node</string>
+    <string name="tool_add_text">T Text</string>
+    <string name="tool_connect">Connect</string>
+    <string name="tool_select">Select</string>
+    <string name="tool_delete">Delete</string>
+    <string name="tool_save">Save</string>
+    <string name="tool_export">Export</string>
+    <string name="tool_undo">Undo</string>
+    <string name="tool_redo">Redo</string>
+    <string name="tool_projects">Files</string>
+    <string name="tool_settings">Config</string>
+    <string name="tool_zoom_in">+</string>
+    <string name="tool_zoom_out">-</string>
+    <string name="tool_fit_reset">100%</string>
+
+    <!-- Content Descriptions -->
+    <string name="cd_app_icon">Project Blueprint Icon</string>
+    <string name="cd_tool_add_node">Add architecture node</string>
+    <string name="cd_tool_add_text">Add sticky text note</string>
+    <string name="cd_tool_connect">Toggle connect mode</string>
+    <string name="cd_tool_select">Toggle select and drag mode</string>
+    <string name="cd_tool_delete">Delete selected item</string>
+    <string name="cd_tool_save">Save blueprint project</string>
+    <string name="cd_tool_export">Export or print blueprint</string>
+    <string name="cd_tool_undo">Undo last action</string>
+    <string name="cd_tool_redo">Redo last action</string>
+    <string name="cd_tool_projects">Open saved projects</string>
+    <string name="cd_tool_settings">Open settings</string>
+    <string name="cd_toggle_toolbar">Collapse or expand toolbar</string>
+    <string name="cd_canvas">Interactive architecture blueprint canvas</string>
+
+    <!-- Canvas Modes & Status Bar -->
+    <string name="mode_select">MODE: SELECT / DRAG</string>
+    <string name="mode_connect">MODE: CONNECT (TAP SOURCE -> TARGET)</string>
+    <string name="mode_connect_pending">CONNECTING FROM: %1$s (TAP TARGET)</string>
+    <string name="status_nodes_connectors">Nodes: %1$d | Links: %2$d | Zoom: %3$d%%</string>
+    <string name="status_hint_double_tap">Double-tap node or link to edit</string>
+
+    <!-- Default / Sample Node Content -->
+    <string name="default_node_title">New Service</string>
+    <string name="default_node_desc">Describe component role</string>
+    <string name="default_text_title">Note</string>
+    <string name="default_text_desc">Architecture annotation</string>
+    <string name="default_connector_label">HTTPS</string>
+
+    <!-- Starter Template Nodes -->
+    <string name="starter_client_title">Android App</string>
+    <string name="starter_client_desc">Mobile Client UI</string>
+    <string name="starter_api_title">API Gateway</string>
+    <string name="starter_api_desc">REST / Auth Router</string>
+    <string name="starter_db_title">Core Database</string>
+    <string name="starter_db_desc">Primary Data Store</string>
+    <string name="starter_link_1">HTTPS / JSON</string>
+    <string name="starter_link_2">SQL Query</string>
+
+    <!-- Node Presets / Icons -->
+    <string name="icon_android">Android</string>
+    <string name="icon_server">Server</string>
+    <string name="icon_database">Database</string>
+    <string name="icon_payment">Payment</string>
+    <string name="icon_api">API</string>
+    <string name="icon_provider">Provider</string>
+    <string name="icon_user">User</string>
+    <string name="icon_cloud">Cloud</string>
+    <string name="icon_text">Note</string>
+
+    <!-- Node Colors -->
+    <string name="color_white">White</string>
+    <string name="color_blue">Sky Blue</string>
+    <string name="color_gray">Win98 Gray</string>
+    <string name="color_yellow">Note Yellow</string>
+
+    <!-- Node Edit Dialog -->
+    <string name="dialog_node_edit_title">Edit Node Properties</string>
+    <string name="dialog_node_title_label">Node Title</string>
+    <string name="dialog_node_title_hint">e.g. Auth Server</string>
+    <string name="dialog_node_desc_label">Description / Subtitle</string>
+    <string name="dialog_node_desc_hint">e.g. Handles JWT &amp; OAuth2</string>
+    <string name="dialog_node_icon_label">Component Icon</string>
+    <string name="dialog_node_color_label">Card Fill Color</string>
+    <string name="dialog_btn_apply">OK</string>
+    <string name="dialog_btn_cancel">Cancel</string>
+    <string name="dialog_btn_delete">Delete</string>
+
+    <!-- Connector Edit Dialog -->
+    <string name="dialog_connector_edit_title">Edit Connector Properties</string>
+    <string name="dialog_connector_label">Connection Label</string>
+    <string name="dialog_connector_hint">e.g. HTTPS, JSON, gRPC, API</string>
+    <string name="dialog_connector_style">Routing Style</string>
+    <string name="connector_style_orthogonal">Orthogonal (90 deg)</string>
+    <string name="connector_style_bezier">Curved (Bezier)</string>
+    <string name="dialog_connector_color">Line Color</string>
+    <string name="connector_color_black">Classic Black</string>
+    <string name="connector_color_navy">Blueprint Navy</string>
+
+    <!-- Save / Export / Projects Dialog -->
+    <string name="dialog_save_title">Save Blueprint Project</string>
+    <string name="dialog_save_name_label">Project Name</string>
+    <string name="dialog_save_name_hint">Enter project title</string>
+    <string name="dialog_export_title">Export &amp; Print Blueprint</string>
+    <string name="export_png_gallery">Export PNG to Gallery</string>
+    <string name="export_json_file">Export JSON File</string>
+    <string name="import_json_file">Import JSON File</string>
+    <string name="export_print">Print Blueprint</string>
+    <string name="dialog_projects_title">Saved Blueprints</string>
+    <string name="btn_new_project">New Blank</string>
+    <string name="btn_load_project">Open</string>
+    <string name="projects_empty">No saved blueprints yet. Tap Save to store your current design.</string>
+    <string name="project_meta_format">%1$d nodes • %2$d links</string>
+
+    <!-- Settings Activity -->
+    <string name="settings_title">System Settings - Project Blueprint</string>
+    <string name="settings_section_general">Workspace &amp; Display</string>
+    <string name="settings_language_label">Application Language</string>
+    <string name="settings_language_desc">Switch between English and Indonesian</string>
+    <string name="settings_btn_change_lang">Language...</string>
+    <string name="settings_theme_label">Desktop Background Theme</string>
+    <string name="settings_theme_light">Light Teal (#008080)</string>
+    <string name="settings_theme_dark">Dark Retro (#1E1E1E)</string>
+    <string name="settings_snap_label">Auto-Snap Nodes to Grid</string>
+    <string name="settings_snap_desc">Align dragged nodes to 24dp blueprint grid</string>
+    <string name="settings_scroll_mode_label">Single-Finger Canvas Gesture</string>
+    <string name="settings_scroll_pan">Pan Canvas (Pinch to Zoom)</string>
+    <string name="settings_scroll_zoom">Vertical Drag Zoom (Two-Finger Pan)</string>
+    <string name="settings_btn_back">Back to Canvas</string>
+
+    <!-- Language Activity -->
+    <string name="language_title">Regional &amp; Language Settings</string>
+    <string name="language_prompt">Select your preferred display language:</string>
+    <string name="language_english">English (United States)</string>
+    <string name="language_indonesian">Bahasa Indonesia (ID)</string>
+    <string name="language_applied">Language updated</string>
+
+    <!-- Feedback & Errors -->
+    <string name="msg_saved_ok">Blueprint "%1$s" saved locally.</string>
+    <string name="msg_loaded_ok">Loaded "%1$s".</string>
+    <string name="msg_save_error">Error saving blueprint: %1$s</string>
+    <string name="msg_load_error">Failed to read blueprint JSON: %1$s</string>
+    <string name="msg_export_png_ok">Exported PNG to Pictures/ProjectBlueprint.</string>
+    <string name="msg_export_png_err">Could not export PNG: %1$s</string>
+    <string name="msg_export_json_ok">JSON exported successfully.</string>
+    <string name="msg_import_json_ok">Imported blueprint "%1$s".</string>
+    <string name="msg_max_nodes_reached">Maximum limit of 100 nodes reached per canvas.</string>
+    <string name="msg_select_item_first">Tap a node or connector first to delete it.</string>
+    <string name="msg_cannot_connect_self">Cannot connect a node to itself.</string>
+    <string name="msg_connector_created">Linked %1$s -> %2$s</string>
+    <string name="msg_nothing_to_undo">Nothing to undo.</string>
+    <string name="msg_nothing_to_redo">Nothing to redo.</string>
+    <string name="msg_permission_denied_export">Storage permission is required to save PNG on Android 9 or older.</string>
+    <string name="msg_print_job_name">Project Blueprint Diagram</string>
+</resources>

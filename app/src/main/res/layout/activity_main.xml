@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main_window_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/win98_gray"
+    android:orientation="vertical"
+    android:padding="2dp">
+
+    <!-- Top Win98 Active Window Title Bar -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="36dp"
+        android:background="@color/win98_navy"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="8dp"
+        android:paddingEnd="4dp">
+
+        <ImageView
+            android:layout_width="22dp"
+            android:layout_height="22dp"
+            android:layout_marginEnd="8dp"
+            android:contentDescription="@string/cd_app_icon"
+            android:src="@mipmap/ic_launcher" />
+
+        <TextView
+            android:id="@+id/txt_window_title"
+            style="@style/Win98TitleBarText"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/app_name" />
+
+        <Button
+            android:id="@+id/btn_edit_selected"
+            style="@style/Win98ButtonStyle"
+            android:layout_width="wrap_content"
+            android:layout_height="28dp"
+            android:layout_marginEnd="6dp"
+            android:minHeight="28dp"
+            android:paddingStart="8dp"
+            android:paddingEnd="8dp"
+            android:text="@string/dialog_btn_apply"
+            android:textSize="11sp"
+            android:visibility="gone" />
+
+        <Button
+            android:id="@+id/btn_zoom_out"
+            style="@style/Win98ButtonStyle"
+            android:layout_width="34dp"
+            android:layout_height="28dp"
+            android:layout_marginEnd="2dp"
+            android:minWidth="34dp"
+            android:minHeight="28dp"
+            android:padding="0dp"
+            android:text="@string/tool_zoom_out" />
+
+        <Button
+            android:id="@+id/btn_zoom_reset"
+            style="@style/Win98ButtonStyle"
+            android:layout_width="48dp"
+            android:layout_height="28dp"
+            android:layout_marginEnd="2dp"
+            android:minWidth="48dp"
+            android:minHeight="28dp"
+            android:padding="0dp"
+            android:text="@string/tool_fit_reset"
+            android:textSize="11sp" />
+
+        <Button
+            android:id="@+id/btn_zoom_in"
+            style="@style/Win98ButtonStyle"
+            android:layout_width="34dp"
+            android:layout_height="28dp"
+            android:minWidth="34dp"
+            android:minHeight="28dp"
+            android:padding="0dp"
+            android:text="@string/tool_zoom_in" />
+    </LinearLayout>
+
+    <!-- Main Workspace: Collapsible Win98 Toolbar + Infinite Blueprint Canvas -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="horizontal">
+
+        <com.projectblueprint.ui.Win98ToolbarView
+            android:id="@+id/win98_toolbar"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent" />
+
+        <FrameLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="@color/win98_black"
+            android:padding="2dp">
+
+            <com.projectblueprint.canvas.BlueprintCanvasView
+                android:id="@+id/blueprint_canvas"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:contentDescription="@string/cd_canvas" />
+        </FrameLayout>
+    </LinearLayout>
+
+    <!-- Bottom Win98 Taskbar / Status Bar -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="34dp"
+        android:background="@color/win98_gray"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingTop="2dp">
+
+        <Button
+            android:id="@+id/btn_win98_start"
+            style="@style/Win98ButtonStyle"
+            android:layout_width="wrap_content"
+            android:layout_height="28dp"
+            android:layout_marginEnd="6dp"
+            android:minHeight="28dp"
+            android:paddingStart="10dp"
+            android:paddingEnd="10dp"
+            android:text="@string/btn_start"
+            android:textSize="11sp" />
+
+        <TextView
+            android:id="@+id/txt_status_mode"
+            android:layout_width="0dp"
+            android:layout_height="26dp"
+            android:layout_marginEnd="4dp"
+            android:layout_weight="1.2"
+            android:background="@drawable/win98_statusbar_cell"
+            android:ellipsize="end"
+            android:gravity="center_vertical"
+            android:paddingStart="8dp"
+            android:paddingEnd="8dp"
+            android:singleLine="true"
+            android:text="@string/mode_select"
+            android:textColor="@color/win98_black"
+            android:textSize="11sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/txt_status_counts"
+            android:layout_width="0dp"
+            android:layout_height="26dp"
+            android:layout_marginEnd="4dp"
+            android:layout_weight="1"
+            android:background="@drawable/win98_statusbar_cell"
+            android:ellipsize="end"
+            android:gravity="center_vertical"
+            android:paddingStart="8dp"
+            android:paddingEnd="8dp"
+            android:singleLine="true"
+            android:textColor="@color/win98_black"
+            android:textSize="11sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="26dp"
+            android:background="@drawable/win98_statusbar_cell"
+            android:gravity="center_vertical"
+            android:paddingStart="8dp"
+            android:paddingEnd="8dp"
+            android:singleLine="true"
+            android:text="@string/status_hint_double_tap"
+            android:textColor="@color/win98_gray_dark"
+            android:textSize="11sp" />
+    </LinearLayout>
+</LinearLayout>
